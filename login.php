@@ -41,7 +41,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             <div class="alert alert-danger"><?php echo htmlspecialchars($error); ?></div>
         <?php endif; ?>
         <?php if (isset($_GET['error']) && $_GET['error'] == 'invalid_user'): ?>
-            <div class="alert alert-danger">Invalid user session. Please log in again.</div>
+            <div class="alert alert-danger">Invalid user. Please log in again.</div>
         <?php endif; ?>
         <?php if (isset($_GET['success'])): ?>
             <div class="alert alert-success"><?php echo htmlspecialchars($_GET['success']); ?></div>
