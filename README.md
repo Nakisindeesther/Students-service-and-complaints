@@ -35,7 +35,7 @@ A local web server (e.g., Apache, Nginx, or PHP's built-in server).
 Installation
 
 Clone the repository:
-textgit clone https://github.com/yourusername/students-service-and-complaints-portal.git
+textgit clone https://github.com/Nakisindeesther/students-service-and-complaints-portal.git
 cd students-service-and-complaints-portal
 
 Set up the MySQL database:
