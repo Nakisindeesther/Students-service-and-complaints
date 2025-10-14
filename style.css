@@ -1,0 +1,164 @@
+/* Reset Bootstrap conflicts */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Dark Mode (default) */
+body.dark-mode {
+    background: #000 !important;
+    color: #fff !important;
+}
+body.dark-mode .sidebar, body.dark-mode .card, body.dark-mode .modal-content {
+    background: #15202b !important;
+    border-color: #333 !important;
+}
+body.dark-mode .nav-link, body.dark-mode .card-body, body.dark-mode .form-control {
+    color: #fff !important;
+}
+body.dark-mode .nav-link:hover {
+    background: #1da1f2 !important;
+    color: #fff !important;
+}
+body.dark-mode .form-control {
+    background: #1c2938 !important;
+    border-color: #333 !important;
+}
+
+/* Light Mode */
+body.light-mode {
+    background: #fff !important;
+    color: #000 !important;
+}
+body.light-mode .sidebar, body.light-mode .card, body.light-mode .modal-content {
+    background: #f5f5f5 !important;
+    border-color: #ddd !important;
+}
+body.light-mode .nav-link, body.light-mode .card-body, body.light-mode .form-control {
+    color: #000 !important;
+}
+body.light-mode .nav-link:hover {
+    background: #0d8bd9 !important;
+    color: #fff !important;
+}
+body.light-mode .form-control {
+    background: #fff !important;
+    border-color: #ccc !important;
+}
+
+/* Left Sidebar (X-like) */
+.left-sidebar {
+    width: 280px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+}
+.left-sidebar .logo h3 {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+.left-sidebar .nav-link {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 30px;
+    transition: background 0.2s;
+}
+.left-sidebar .nav-link i {
+    font-size: 24px;
+}
+.left-sidebar .nav-link.active {
+    font-weight: 800;
+}
+.left-sidebar .post-button {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 30px;
+}
+.left-sidebar .profile-pic {
+    width: 48px;
+    height: 48px;
+}
+.profile-menu {
+    z-index: 1000;
+    width: 200px;
+}
+
+/* Right Sidebar */
+.right-sidebar {
+    width: 250px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+}
+.trending-section li {
+    font-size: 14px;
+}
+
+/* Feed */
+.feed {
+    max-width: 600px;
+    margin-left: 290px;
+    margin-right: 260px;
+}
+.post-header .timestamp {
+    font-size: 12px;
+}
+.post video, .post img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.post-actions .btn i {
+    margin-right: 5px;
+}
+.comment .profile-pic {
+    width: 32px;
+    height: 32px;
+}
+.x-post {
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Post Modal */
+#postModal .modal-content {
+    border-radius: 15px;
+}
+#postModal .modal-dialog {
+    max-width: 500px;
+}
+#postModal .form-control {
+    border-radius: 10px;
+}
+#postModal textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+#emoji-btn, #gif-btn {
+    font-size: 14px;
+}
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .left-sidebar, .right-sidebar {
+        display: none;
+    }
+    .feed {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}
